@@ -1,0 +1,9 @@
+C:/LUCKY/DAA PROJECT/FileComparisonTool/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/FileComparisonTool.dir
+C:/LUCKY/DAA PROJECT/FileComparisonTool/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/edit_cache.dir
+C:/LUCKY/DAA PROJECT/FileComparisonTool/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/rebuild_cache.dir
+C:/LUCKY/DAA PROJECT/FileComparisonTool/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/list_install_components.dir
+C:/LUCKY/DAA PROJECT/FileComparisonTool/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/install.dir
+C:/LUCKY/DAA PROJECT/FileComparisonTool/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/install/local.dir
+C:/LUCKY/DAA PROJECT/FileComparisonTool/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/install/strip.dir
+C:/LUCKY/DAA PROJECT/FileComparisonTool/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/FileComparisonTool_autogen_timestamp_deps.dir
+C:/LUCKY/DAA PROJECT/FileComparisonTool/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/FileComparisonTool_autogen.dir
